@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>照片墙效果</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f0f0f0;
+        }
+
+        .photo-wall {
+            position: relative;
+            width: 400px;
+            height: 400px;
+        }
+
+        .photo {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        /* 照片位置 */
+        .photo:nth-child(1) {
+            top: 0;
+            left: 0;
+            background-image: url('https://via.placeholder.com/100');
+        }
+
+        .photo:nth-child(2) {
+            top: 0;
+            left: 150px;
+            background-image: url('https://via.placeholder.com/100/4caf50');
+        }
+
+        .photo:nth-child(3) {
+            top: 0;
+            left: 300px;
+            background-image: url('https://via.placeholder.com/100/ff5722');
+        }
+
+        .photo:nth-child(4) {
+            top: 150px;
+            left: 75px;
+            background-image: url('https://via.placeholder.com/100/03a9f4');
+        }
+
+        .photo:nth-child(5) {
+            top: 150px;
+            left: 225px;
+            background-image: url('https://via.placeholder.com/100/e91e63');
+        }
+
+        .photo:nth-child(6) {
+            top: 300px;
+            left: 0;
+            background-image: url('https://via.placeholder.com/100/9c27b0');
+        }
+
+        .photo:nth-child(7) {
+            top: 300px;
+            left: 150px;
+            background-image: url('https://via.placeholder.com/100/ffc107');
+        }
+
+        .photo:nth-child(8) {
+            top: 300px;
+            left: 300px;
+            background-image: url('https://via.placeholder.com/100/8bc34a');
+        }
+    </style>
+</head>
+<body>
+    <div class="photo-wall">
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+        <div class="photo"></div>
+    </div>
+</body>
+</html>
